@@ -1,5 +1,5 @@
 ﻿{
-"Version": "0.8.11.0",
+"Version": "0.8.13.0",
 "Object": {
 "$type": "RogueEssence.Ground.GroundMap, RogueEssence",
 "TexSize": 3,
@@ -54871,7 +54871,7 @@
 "AssetName": "TarroTownBigTree",
 "Music": "",
 "EdgeView": 1,
-"NoSwitching": false,
+"NoSwitching": true,
 "ViewCenter": null,
 "ViewOffset": {
 "X": 0,

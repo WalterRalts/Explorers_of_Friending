@@ -18,7 +18,7 @@ local right_house = -1
 ---SwampTown.Init(map)
 --Engine callback function
 function SwampTown.Init(map)
-  if GAME:GetPlayerPartyCount() >= 2 then
+  if GAME:GetPlayerPartyCount() >= 2 and SV.Story.sect > 1 then
     right_house = 7
   end
 end

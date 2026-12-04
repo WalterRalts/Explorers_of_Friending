@@ -55,6 +55,7 @@ function TarroTownSquare.Enter(map)
     SOUND:PlayBGM("None", false, 0)
     GROUND:TeleportTo(munch, 455, 210, Direction.Down, 0)
     GROUND:TeleportTo(lax, 390, 210, Direction.Left, 0)
+    GROUND:CharSetAnim(lax, "Sleep", true)
   end
   if plus_minus ~= nil then
     GROUND:TeleportTo(getic, 1685, 220, Direction.Down, 0)

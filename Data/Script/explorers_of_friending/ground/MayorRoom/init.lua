@@ -11,7 +11,6 @@ require 'explorers_of_friending.ground.MayorRoom.cutscene'
 local MayorRoom = {}
 local time = 0
 
-
 local function wait()
   local maru = CH("PLAYER")
   local azura = CH("Teammate1")

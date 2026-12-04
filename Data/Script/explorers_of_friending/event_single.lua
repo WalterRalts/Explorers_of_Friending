@@ -35,7 +35,8 @@ function SINGLE_CHAR_SCRIPT.BagCount(owner, ownerChar, context, args)
 
 	if item_count == bag_limit then
 		if bag_warn == false then
-			GAME:WaitFrames(25)
+			GAME:WaitFrames(35)
+			SOUND:PlaySE("Menu/BagFill")
 			_DUNGEON:LogMsg("Your inventory is full. Any picked up items will be removed!")
 			bag_warn = true
 		end
@@ -46,9 +47,11 @@ function SINGLE_CHAR_SCRIPT.BagCount(owner, ownerChar, context, args)
 	if item_count > bag_limit then
 		PrintInfo("Too many items!")
 		local extra_item = GAME:GetPlayerBagItem(SV.bag_size)
+
 		GAME:GivePlayerStorageItem(extra_item)
 		GAME:TakePlayerBagItem(SV.bag_size, true)
-		GAME:WaitFrames(25)
+		GAME:WaitFrames(35)
+		SOUND:PlaySE("Menu/BagDrop")
 		_DUNGEON:LogMsg("But no one can carry anymore, so it was thrown away somewhere!")
 	end
 end

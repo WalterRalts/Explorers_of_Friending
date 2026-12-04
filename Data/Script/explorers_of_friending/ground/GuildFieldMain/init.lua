@@ -192,7 +192,7 @@ function GuildFieldMain.Smear_Action(obj, activator)
     local zoomer = CH("Zoomer")
     local smear = CH("Smear")
 
-   EXPLCOMMON.FaceEachother(leader, smear)
+    EXPLCOMMON.FaceEachother(leader, smear)
     if activator.Nickname == "Rexio" then
       UI:SetSpeaker(leader)
       UI:SetSpeakerEmotion("Worried")
@@ -210,7 +210,7 @@ function GuildFieldMain.Smear_Action(obj, activator)
       UI:SetSpeakerEmotion("Worried")
       UI:WaitShowTimedDialogue("I expected Zoomer to")
 
-     EXPLCOMMON.FaceEachother(smear, zoomer)
+      EXPLCOMMON.FaceEachother(smear, zoomer)
 
       UI:SetSpeaker(zoomer)
       UI:SetSpeakerEmotion("Angry")

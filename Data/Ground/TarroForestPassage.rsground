@@ -1,5 +1,5 @@
 ﻿{
-"Version": "0.8.12.0",
+"Version": "0.8.13.0",
 "Object": {
 "$type": "RogueEssence.Ground.GroundMap, RogueEssence",
 "TexSize": 3,
@@ -56071,7 +56071,7 @@
 {
 "EntName": "Storage",
 "Direction": 0,
-"EntEnabled": true,
+"EntEnabled": false,
 "EntOrder": 0,
 "InteractOrder": 0,
 "triggerType": 1,
@@ -56105,7 +56105,7 @@
 "Y": 8
 },
 "Collider": {
-"X": 288,
+"X": 336,
 "Y": 264,
 "Width": 24,
 "Height": 24

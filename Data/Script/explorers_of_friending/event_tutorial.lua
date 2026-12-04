@@ -339,7 +339,7 @@ function SINGLE_CHAR_SCRIPT.DungeonDialogue(owner, ownerChar, context, args)
 
 			UI:SetSpeaker(third)
 			UI:SetSpeakerEmotion("Stunned")
-			UI:WaitShowDialogue("...is your sister usually this obsessed?")
+			UI:WaitShowDialogue("...is your sister usually this excited for apples?")
 
 			UI:SetSpeaker(leader)
 			UI:SetSpeakerEmotion("Normal")

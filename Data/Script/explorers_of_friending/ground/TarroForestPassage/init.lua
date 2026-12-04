@@ -51,7 +51,7 @@ function TarroForestPassage.Enter(map)
     GROUND:Unhide("Storage")
     if SV.Story.sect == 1 then
       Dark.Darkness()
-    else
+    elseif SV.Story.sect > 1 then
       GROUND:Unhide("blockbug1")
       GROUND:Unhide("blockbug2")
       GROUND:Unhide("blockbug3")

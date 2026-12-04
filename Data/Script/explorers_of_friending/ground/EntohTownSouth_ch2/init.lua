@@ -220,6 +220,7 @@ end
 function EntohTownSouth_ch2.Clean_Action(obj, activator)
   local clean = CH("Clean")
   local tidy = CH("Tidy")
+  
   if rextalk.mstidy == false then
     EXPLCOMMON.SetCharAndEmotion(clean, "Normal")
     UI:WaitShowDialogue("Oh dear, I haven't seen your father all day.")
@@ -230,6 +231,7 @@ function EntohTownSouth_ch2.Clean_Action(obj, activator)
       EXPLCOMMON.SetCharAndEmotion(clean, "Worried")
       UI:WaitShowDialogue("Hopefully my daughter isn't getting dirty out there.")
     else
+      EXPLCOMMON.FaceEachother(clean, tidy)
       EXPLCOMMON.SetCharAndEmotion(clean, "Worried")
       UI:WaitShowDialogue("It's not like you to keep such dirt you!")
 

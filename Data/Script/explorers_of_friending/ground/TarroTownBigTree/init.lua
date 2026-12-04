@@ -41,6 +41,7 @@ function TarroTownBigTree.TryAgain(map)
   GROUND:CharSetAnim(senna, "Laying", true)
   GROUND:CharSetAnim(puchi, "Laying", true)
 
+  SV.tarro_tree_hollows.in_boss = false
   UI:SetSpeaker(ziggy)
   UI:SetSpeakerEmotion("Pain")
   UI:WaitShowDialogue("...w-what just happened...?")

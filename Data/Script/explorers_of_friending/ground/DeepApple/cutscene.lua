@@ -70,7 +70,7 @@ function Core.AppleOut()
         ("Let's go!")
     }
 
-    UI:BeginChoiceMenu("(What should I do...?)", choices, 1, 2)
+    UI:BeginChoiceMenu("(What should we do...?)", choices, 1, 2)
     UI:WaitForChoice()
     local result = UI:ChoiceResult()
     if result == 1 then

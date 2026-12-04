@@ -248,9 +248,9 @@ function ZoomerBoss.PostBattle()
 
   EXPLCOMMON.FaceEachother(maru, azura)
   UI:SetSpeaker(azura)
-  UI:SetSpeakerEmotion("Normal")
+  UI:SetSpeakerEmotion("Happy")
   UI:WaitShowDialogue("He'll just have to deal with it.")
-  UI:WaitShowDialogue("Come on, Maru! Let's go back for pie!")
+  UI:WaitShowDialogue("Come on, Maru![pause=15] Let's go back for pie!")
 
   local coro1 = TASK:BranchCoroutine(function()
     GROUND:MoveToPosition(azura, azura.Position.X, -50, true, 3)

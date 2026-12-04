@@ -1,5 +1,5 @@
 ﻿{
-"Version": "0.8.12.0",
+"Version": "0.8.13.0",
 "Object": {
 "$type": "RogueEssence.Data.ZoneData, RogueEssence",
 "Name": {
@@ -19,6 +19,7 @@
 "BagRestrict": -1,
 "KeepTreasure": false,
 "BagSize": -1,
+"CustomRestrictions": [],
 "Persistent": false,
 "Rescues": 0,
 "Rogue": 0,
@@ -41,6 +42,8 @@
 "TimeLimit": 2000,
 "TileSight": 1,
 "CharSight": 2,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": true
 }
 },
@@ -523,6 +526,8 @@
 "TimeLimit": 2000,
 "TileSight": 1,
 "CharSight": 2,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": true
 }
 },
@@ -1005,6 +1010,8 @@
 "TimeLimit": 2000,
 "TileSight": 1,
 "CharSight": 2,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": true
 }
 },
@@ -1487,6 +1494,8 @@
 "TimeLimit": 2000,
 "TileSight": 1,
 "CharSight": 2,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": true
 }
 },
@@ -1969,6 +1978,8 @@
 "TimeLimit": 2000,
 "TileSight": 1,
 "CharSight": 2,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": true
 }
 },
@@ -2451,6 +2462,8 @@
 "TimeLimit": 2000,
 "TileSight": 1,
 "CharSight": 2,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": true
 }
 },
@@ -2933,6 +2946,8 @@
 "TimeLimit": 2000,
 "TileSight": 1,
 "CharSight": 2,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": true
 }
 },
@@ -3415,6 +3430,8 @@
 "TimeLimit": 2000,
 "TileSight": 1,
 "CharSight": 2,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": true
 }
 },
@@ -3896,8 +3913,8 @@
 "Max": 51
 },
 "AddAmount": {
-"Min": 25,
-"Max": 36
+"Min": 20,
+"Max": 31
 },
 "ModStates": [
 {
@@ -4193,14 +4210,45 @@
 "Spawn": {
 "Spawn": {
 "BaseForm": {
+"Species": "croagunk",
+"Form": 0,
+"Skin": "",
+"Gender": -1
+},
+"Level": {
+"Min": 3,
+"Max": 7
+},
+"SpecifiedSkills": [],
+"Intrinsic": "",
+"Tactic": "wander_normal",
+"SpawnConditions": [],
+"SpawnFeatures": [
+{
+"$type": "PMDC.LevelGen.MobSpawnWeak, PMDC"
+}
+]
+},
+"Role": 0
+},
+"Rate": 100,
+"Range": {
+"Min": 0,
+"Max": 9
+}
+},
+{
+"Spawn": {
+"Spawn": {
+"BaseForm": {
 "Species": "gloom",
 "Form": 0,
 "Skin": "",
 "Gender": -1
 },
 "Level": {
-"Min": 8,
-"Max": 15
+"Min": 5,
+"Max": 11
 },
 "SpecifiedSkills": [
 "absorb"
@@ -4274,20 +4322,7 @@
 },
 {
 "$type": "RogueEssence.LevelGen.MobSpawnStatus, RogueEssence",
-"Statuses": [
-{
-"Spawn": {
-"ID": "sleep",
-"StatusStates": [
-{
-"$type": "RogueEssence.Dungeon.CountState, RogueEssence",
-"Count": 10
-}
-]
-},
-"Rate": 10
-}
-]
+"Statuses": []
 }
 ]
 },
@@ -4295,7 +4330,7 @@
 },
 "Rate": 50,
 "Range": {
-"Min": 4,
+"Min": 5,
 "Max": 9
 }
 },

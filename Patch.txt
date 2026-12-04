@@ -31,6 +31,8 @@ HERTZ
 
 DUNGEONS
 
+- Added a sound to signify bag full
+
 --- TARRO
 
 -- *Tarro Forest
@@ -43,6 +45,7 @@ There should be no more major changes to the main dungeon here, so it will be ma
 - Phantump has a lower chance of spawning and will no longer slow wander.
 - Kricketot and Deerling will now spawn.
 - Slightly decreased the overall levels of Pokemon on this floor.
+- Budew no longer knows Absorb on the first 7 floors of the dungeon.
 
 -- Dark Tarro Forest (6 + 7F -> 5 + 6F)
 The dungeon seemed to pose immediate threat to Maru and Azura, with Pokemon learning moves that should've been weakened.

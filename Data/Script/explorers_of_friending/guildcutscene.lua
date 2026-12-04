@@ -536,7 +536,8 @@ function Guild.Day2()
 
     UI:SetSpeaker(smear)
     UI:SetSpeakerEmotion("Pain")
-    UI:WaitShowDialogue("Rexio, please.[pause=0] [emote=Worried]I am hoping that you three will do better than before, very important people are coming in today or tomorrow.")
+    UI:WaitShowDialogue("Rexio, please.[pause=0] [emote=Worried]I am hoping that you three will do better than before.")
+    UI:WaitShowDialogue("My guild dreams are on the greatest verge of being a reality.")
     UI:WaitShowDialogue("Those people are going to build up my dreams and I do not want to have this go bad.")
     GROUND:CharTurnToCharAnimated(smear, maru, 6)
 
@@ -546,7 +547,8 @@ function Guild.Day2()
 
     UI:SetSpeaker(zoomer)
     UI:SetSpeakerEmotion("Stunned")
-    UI:WaitShowDialogue("He's all nervous that he went to set a guild approval appointment earlier than he should've[pause=0], and now he's gotta figure out how to explain why kids are in his forefront.")
+    UI:WaitShowDialogue("He's all nervous 'cuz he went to set a guild approval appointment earlier than he should've.")
+    UI:WaitShowDialogue("Now he's gotta figure out how to explain why kids are his only members.")
 
     local function jumpup()
        EXPLCOMMON.CharAngryHop("Smear")
@@ -637,7 +639,6 @@ function Guild.Day2()
         UI:SetSpeakerEmotion("Angry")
         UI:WaitShowTimedDialogue("Blame the kid!!", 80)
         GAME:WaitFrames(20)
-        
     end)
     local cc2 = TASK:BranchCoroutine(function()
         GAME:WaitFrames(55)

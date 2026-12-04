@@ -64,7 +64,7 @@ function North.Upward()
       local pins = CH("Teammate4")
 
       local coro3 = TASK:BranchCoroutine(function()
-            GAME:MoveCamera(MRKR("k1").Position.X, MRKR("k1").Position.Y, 1, false)
+            GAME:MoveCamera(MRKR("k1").Position.X, 224, 1, false)
             EXPLCOMMON.TeleportToMarker(kassy, "NorthEnter", Dir8.Down)
             end)
       local coro4 = TASK:BranchCoroutine(function()
@@ -90,7 +90,7 @@ function North.Upward()
       local function ohno()
             GROUND:CharAnimateTurnTo(kassy, Dir8.Up, 3)
       end
-      
+
       UI:SetSpeaker(kassy)
       UI:SetSpeakerEmotion("Surprised")
       UI:WaitShowDialogue("([script=0]...what?![script=1] How did-...? ...no way...)", {what, huh, ohno})
@@ -108,19 +108,36 @@ function North.Upward()
 
       UI:SetSpeaker(quag)
       UI:SetSpeakerEmotion("Normal")
-      UI:WaitShowDialogue("Mhm, we're gonna half to take it back and arrest you, hmm?")
+      UI:WaitShowDialogue("Mhm, we're gonna have to take it back and arrest you, hmm?")
 
       UI:SetSpeaker(kassy)
       UI:SetSpeakerEmotion("Stunned")
       UI:WaitShowDialogue("But I have nothing on my person[pause=10], you must have the wrong guy.")
 
-      UI:SetSpeaker(pins)
-      UI:SetSpeakerEmotion("Sigh")
-      UI:WaitShowDialogue("...thinks we're stupid.")
-
       UI:SetSpeaker(sprout)
       UI:SetSpeakerEmotion("Stunned")
-      UI:WaitShowDialogue("The tide has changed. It is now highly likely our best interest to stop you right here.")
+      UI:WaitShowDialogue("And thy tides art changing. It is now highly likely our best interest to stop you right here.")
 
       COMMON.BossTransition(false)
+      GAME:EnterZone("dane_desert", 0, 0, 0)
+end
+
+function North.Downward()
+      local kassy = CH("Kassy")
+      local quag = CH("PLAYER")
+      local clod = CH("Teammate1")
+      local sprout = CH("Teammate2")
+      local skits = CH("Teammate3")
+      local pins = CH("Teammate4")
+
+      EXPLCOMMON.TeleportToMarker(kassy, )
+      UI:SetSpeaker(kassy)
+      UI:SetSpeakerEmotion("Pain")
+      UI:WaitShowDialogue("...no... no...!")
+
+      UI:SetSpeaker(skits)
+      UI:SetSpeakerEmotion("Pain")
+      UI:WaitShowDialogue("...no... no...!")
+
+      GAME:EnterGroundMap("guild_field", "GuildField", "Start")
 end
