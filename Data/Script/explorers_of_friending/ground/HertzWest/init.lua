@@ -20,9 +20,10 @@ function HertzWest.Init(map)
   if SV.Story.sect < 4 then
     Line.Short()
     West_visit = true
-  else
+  elseif SV.Story.sect == 4 then
     Line.Interrupt()
     SV.Story.sect = 5
+  else
   end
 end
 

@@ -16,7 +16,7 @@ local DesertN = {}
 ---DesertN.Init(map)
 --Engine callback function
 function DesertN.Init(map)
-  
+  EXPLCOMMON.AllyFollow(true, true)
 end
 
 ---DesertN.Enter(map)

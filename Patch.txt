@@ -82,6 +82,8 @@ EXP Gain: 100% -> 25%
 
 --- HERTZ
 
+- Fixed an incorrect naming convention
+
 -- Osias Ruins
 
 - Fixed a rare issue with the starting room not having any exits.

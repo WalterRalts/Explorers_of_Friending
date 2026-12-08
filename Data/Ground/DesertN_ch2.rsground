@@ -55374,7 +55374,7 @@
 "CollisionDisabled": false,
 "Collider": {
 "X": 317,
-"Y": 396,
+"Y": 404,
 "Width": 16,
 "Height": 16
 }
@@ -55757,8 +55757,8 @@
 },
 "CollisionDisabled": false,
 "Collider": {
-"X": 340,
-"Y": 406,
+"X": 339,
+"Y": 407,
 "Width": 16,
 "Height": 16
 }

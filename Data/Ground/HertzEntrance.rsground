@@ -1,5 +1,5 @@
 ﻿{
-"Version": "0.8.12.0",
+"Version": "0.8.13.0",
 "Object": {
 "$type": "RogueEssence.Ground.GroundMap, RogueEssence",
 "TexSize": 3,
@@ -109115,6 +109115,76 @@
 "Collider": {
 "X": 484,
 "Y": 16,
+"Width": 16,
+"Height": 16
+}
+},
+{
+"EntName": "r1",
+"Direction": 0,
+"EntEnabled": true,
+"EntOrder": 0,
+"InteractOrder": 0,
+"triggerType": 0,
+"Collider": {
+"X": 518,
+"Y": 23,
+"Width": 16,
+"Height": 16
+}
+},
+{
+"EntName": "a1",
+"Direction": 0,
+"EntEnabled": true,
+"EntOrder": 0,
+"InteractOrder": 0,
+"triggerType": 0,
+"Collider": {
+"X": 452,
+"Y": 22,
+"Width": 16,
+"Height": 16
+}
+},
+{
+"EntName": "m2",
+"Direction": 0,
+"EntEnabled": true,
+"EntOrder": 0,
+"InteractOrder": 0,
+"triggerType": 0,
+"Collider": {
+"X": 515,
+"Y": 326,
+"Width": 16,
+"Height": 16
+}
+},
+{
+"EntName": "a2",
+"Direction": 0,
+"EntEnabled": true,
+"EntOrder": 0,
+"InteractOrder": 0,
+"triggerType": 0,
+"Collider": {
+"X": 449,
+"Y": 313,
+"Width": 16,
+"Height": 16
+}
+},
+{
+"EntName": "r2",
+"Direction": 0,
+"EntEnabled": true,
+"EntOrder": 0,
+"InteractOrder": 0,
+"triggerType": 0,
+"Collider": {
+"X": 522,
+"Y": 353,
 "Width": 16,
 "Height": 16
 }

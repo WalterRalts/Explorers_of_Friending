@@ -67991,7 +67991,7 @@
 "Direction": 0,
 "IsInteracting": false,
 "AIEnabled": true,
-"EntName": "Hertz Guildmaster",
+"EntName": "Hertz_Guildmaster",
 "EntEnabled": false,
 "EntOrder": 0,
 "InteractOrder": 0,
@@ -68536,7 +68536,7 @@
 }
 },
 {
-"EntName": "h1",
+"EntName": "h3",
 "Direction": 0,
 "EntEnabled": true,
 "EntOrder": 0,
@@ -68557,8 +68557,36 @@
 "InteractOrder": 0,
 "triggerType": 0,
 "Collider": {
-"X": 305,
-"Y": 265,
+"X": 304,
+"Y": 304,
+"Width": 16,
+"Height": 16
+}
+},
+{
+"EntName": "a3",
+"Direction": 0,
+"EntEnabled": true,
+"EntOrder": 0,
+"InteractOrder": 0,
+"triggerType": 0,
+"Collider": {
+"X": 326,
+"Y": 273,
+"Width": 16,
+"Height": 16
+}
+},
+{
+"EntName": "m3",
+"Direction": 0,
+"EntEnabled": true,
+"EntOrder": 0,
+"InteractOrder": 0,
+"triggerType": 0,
+"Collider": {
+"X": 280,
+"Y": 283,
 "Width": 16,
 "Height": 16
 }
@@ -68572,21 +68600,35 @@
 "triggerType": 0,
 "Collider": {
 "X": 323,
-"Y": 248,
+"Y": 203,
 "Width": 16,
 "Height": 16
 }
 },
 {
-"EntName": "m1",
+"EntName": "m2",
 "Direction": 0,
 "EntEnabled": true,
 "EntOrder": 0,
 "InteractOrder": 0,
 "triggerType": 0,
 "Collider": {
-"X": 286,
-"Y": 251,
+"X": 431,
+"Y": 427,
+"Width": 16,
+"Height": 16
+}
+},
+{
+"EntName": "h2",
+"Direction": 0,
+"EntEnabled": true,
+"EntOrder": 0,
+"InteractOrder": 0,
+"triggerType": 0,
+"Collider": {
+"X": 284,
+"Y": 172,
 "Width": 16,
 "Height": 16
 }

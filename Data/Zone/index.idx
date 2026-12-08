@@ -511,7 +511,7 @@
 "KeepTreasure": false,
 "BagSize": -1,
 "Rescues": 0,
-"CountedFloors": 1,
+"CountedFloors": 2,
 "CustomRestrictions": [],
 "Rogue": 0,
 "Grounds": [
@@ -536,6 +536,9 @@
 "OsiasLake"
 ],
 "Maps": [
+[
+0
+],
 [
 0
 ]

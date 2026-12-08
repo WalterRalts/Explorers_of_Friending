@@ -26,9 +26,9 @@ function Osias.Init(map)
       EXPLCOMMON.TeleportToMarker(CH("Emburst"), "Flared", Dir8.DownLeft)
     end
   else
-    GROUND:Unhide("Hertz Guildmaster")
+    GROUND:Unhide("Hertz_Guildmaster")
     EXPLCOMMON.TeleportToMarker(CH("Emburst"), "Flared", Dir8.Left)
-    EXPLCOMMON.TeleportToMarker(CH("Hertz Guildmaster"), "h1", Dir8.Right)
+    EXPLCOMMON.TeleportToMarker(CH("Hertz_Guildmaster"), "h1", Dir8.Right)
   end
 end
 
@@ -76,7 +76,7 @@ function Osias.ExitN_Touch(obj, activator)
   if SV.Story.sect <= 3 then
     EXPLCOMMON.FadeEnterGround("OsiasLake", "EnterS")
   else
-    UI:SetSpeaker(CH("Hertz Guildmaster"))
+    UI:SetSpeaker(CH("Hertz_Guildmaster"))
     UI:SetSpeakerEmotion("Worried")
     UI:WaitShowDialogue("I appreciate you three trying to go exploring again, but...")
     UI:SetSpeakerEmotion("Normal")
@@ -106,7 +106,7 @@ function Osias.ExitW_Touch(obj, activator)
 end
 
 function Osias.Hertz_Guildmaster_Action(obj, activator)
-  if SV.Story.sect == 2 then
+  if SV.Story.sect == 3 then
   else
     EXPLCOMMON.FaceEachother(obj, activator)
 
@@ -117,7 +117,7 @@ function Osias.Hertz_Guildmaster_Action(obj, activator)
 end
 
 function Osias.Emburst_Action(obj, activator)
-  if SV.Story.sect == 2 then
+  if SV.Story.sect == 3 then
     EXPLCOMMON.FaceEachother(obj, activator)
 
     UI:SetSpeaker(obj)

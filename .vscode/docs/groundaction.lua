@@ -4,8 +4,7 @@
 ---| '"None"' Remove animation
 ---| '"Idle"' 
 ---| '"Walk"' 
----| '"Hurt"' 
----| '"Run"' 
+---| '"Hurt"'
 ---| '"Charge"'
 ---| '"RearUp"'
 ---| '"EventSleep"'

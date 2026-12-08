@@ -191,7 +191,7 @@ function Osiases.GoingIn()
         end)
     TASK:JoinCoroutines({coro2, coro22, coro222, coro2222, coro22222})
     GAME:CutsceneMode(false)
-    GAME:EnterZone("osias_ruins", 0, 0, 0)
+    GAME:EnterDungeon("osias_ruins", 0, 0, 0, RogueEssence.Data.GameProgress.DungeonStakes.Progress, false, false)
 end
 
 function Osiases.Yikes()

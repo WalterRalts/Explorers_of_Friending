@@ -54,6 +54,7 @@ function Line.Interrupt()
       EXPLCOMMON.SetCharAndEmotion(one, "Angry")
       UI:WaitShowDialogue("Hold it, chumps!")
 
+      SOUND:PlayBGM("GruntsRetribute.ogg", true)
       local coro3 = TASK:BranchCoroutine(function()
             GAME:WaitFrames(15)
             GROUND:MoveToMarker(azura, MRKR("a1"), false, 1)
@@ -78,14 +79,15 @@ function Line.Interrupt()
 
             GAME:WaitFrames(15)
             EXPLCOMMON.SetCharAndEmotion(one, "Angry")
-            GROUND:CharSetAnim(one, "Run", true)
+            GROUND:CharSetAnim(one, "Walk", true)
             UI:WaitShowDialogue("Playing dumb?![pause=60] The key![pause=30] It's ours!")
 
             local function bruh()
                   GROUND:CharSetAnim(one, "None", false)
+                  SOUND:StopBGM()
             end
-            EXPLCOMMON.SetCharAndEmotion(rexio, "Normal")
-            UI:WaitShowDialogue("...[pause=75][emote=Happy]no[script=0].", {bruh})
+            EXPLCOMMON.SetCharAndEmotion(rexio, "Happy")
+            UI:WaitShowDialogue("...no[script=0].", {bruh})
             end)
       local coro6 = TASK:BranchCoroutine(function()
             GAME:MoveCamera((one.Position.X + MRKR("m1").Position.X) / 2, maru.Position.Y, 50, false)
@@ -96,6 +98,7 @@ function Line.Interrupt()
       EXPLCOMMON.SetCharAndEmotion(one, "Stunned")
       UI:WaitShowDialogue("It didn't work...")
 
+      SOUND:PlayBGM("GruntsRetribute.ogg", true)
       EXPLCOMMON.SetCharAndEmotion(two, "Angry")
       UI:WaitShowDialogue("Dummy! Let me do it!")
 
@@ -108,6 +111,7 @@ function Line.Interrupt()
       UI:WaitShowDialogue("...or what?")
 
       GAME:WaitFrames(120)
+      SOUND:StopBGM()
       EXPLCOMMON.SetCharAndEmotion(two, "Stunned")
       UI:WaitShowTimedDialogue("Uhh...", 90)
 
@@ -117,9 +121,11 @@ function Line.Interrupt()
 
       switch(thr, two)
 
+      SOUND:PlayBGM("GruntsRetribute.ogg", true)
       EXPLCOMMON.SetCharAndEmotion(thr, "Normal")
       UI:WaitShowTimedDialogue("We have a certain set of skills", 30)
 
+      SOUND:StopBGM()
       EXPLCOMMON.SetCharAndEmotion(rexio, "Normal")
       UI:WaitShowDialogue("Issues.")
 
@@ -135,7 +141,8 @@ function Line.Interrupt()
       UI:WaitShowDialogue("We're so doomed.")
 
       EXPLCOMMON.FaceEachother(two, fou)
-      EXPLCOMMON.SetCharAndEmotion(two, "Normal")
+      EXPLCOMMON.CharHop("two")
+      EXPLCOMMON.SetCharAndEmotion(two, "Determined")
       UI:WaitShowDialogue("You come up with something, you're our last chance!")
 
       EXPLCOMMON.SetCharAndEmotion(fou, "Stunned")
@@ -143,10 +150,13 @@ function Line.Interrupt()
 
       switch(fou, thr)
       GROUND:CharAnimateTurnTo(two, Direction.Right, 4)
+      SOUND:PlayBGM("GruntsRetribute.ogg", true)
       GAME:WaitFrames(180)
 
+      SOUND:StopBGM()
       EXPLCOMMON.SetCharAndEmotion(fou, "Stunned")
       UI:WaitShowDialogue("I have nothing.")
+      
 
       EXPLCOMMON.SetCharAndEmotion(rexio, "Normal")
       UI:WaitShowDialogue("And you have no key.")
@@ -195,6 +205,7 @@ function Line.Interrupt()
                   GROUND:CharSetAnim(fou, "Charge", true)
                   end)
             TASK:JoinCoroutines({c1, c2, c3, c4})
+            SOUND:PlayBGM("GruntsToBattle.ogg", true)
       end
 
       EXPLCOMMON.SetCharAndEmotion(one, "Happy")
@@ -229,6 +240,7 @@ function Line.Interrupt()
       TASK:JoinCoroutines({c1, c2})
 
       local c3 = TASK:BranchCoroutine(function()
+            SOUND:StopBGM()
             EXPLCOMMON.StartAndStop(ar, "Shoot")
             GROUND:CharSetEmote(ar, "angry", 2)
             ar.CollisionDisabled = true

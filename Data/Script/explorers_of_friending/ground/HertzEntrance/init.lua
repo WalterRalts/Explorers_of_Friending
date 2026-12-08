@@ -43,7 +43,7 @@ function HertzEntrance.Init(map)
     SV.guild.time = 11
   else
     if SV.Story.chap == 2 then
-      if SV.Story.sect >= 4 then
+      if SV.Story.sect >= 4 and SV.Story.flag == 1 then
         HertzTown.Coolup()
       else
         EXPLCOMMON.ThreeTeam()
